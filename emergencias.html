@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="icon" type="image/x-icon" href="Antonia.jpg"> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Números de Emergencia | Primeros Auxilios</title>
+    
+    <style>
+        
+        body {
+            background-color: #c3e3ff; 
+            font-family: Arial, sans-serif;
+            padding-top: 50px; 
+            text-align: center;
+        }
+        
+        .menu-superior {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            background-color: #333;
+            overflow: hidden;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 100;
+        }
+        .menu-superior li {
+            float: left;
+            border-right: 1px solid #bbb;
+        }
+        .menu-superior li a {
+            display: block;
+            color: white;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+        }
+        .menu-superior li a:hover {
+            background-color: #111;
+        }
+
+        .contenido-numeros {
+            margin: 20px auto; 
+            padding: 25px;
+            max-width: 700px;
+            background-color: white; 
+            border: 2px solid #a30000; 
+            border-radius: 10px;
+            box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1);
+            text-align: left;
+        }
+
+        .bloque-numero {
+            background-color: #ffcccc; 
+            border-left: 5px solid #a30000;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+        .bloque-numero h2 {
+            color: #a30000;
+            margin-top: 0;
+        }
+
+        .telefono {
+            font-size: 1.8em;
+            font-weight: bold;
+            color: #a30000; 
+            text-decoration: none; 
+        }
+        .telefono:hover {
+            text-decoration: underline;
+        }
+
+
+        .imagen-emergencia {
+            display: block;
+            margin: 30px auto 0;
+            max-width: 400px; 
+            height: auto; 
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(163, 0, 0, 0.5); 
+        }
+        
+    </style>
+</head>
+<body>
+
+    <nav>
+        <ul class="menu-superior">
+            <li><a href="index.html">Inicio</a></li> 
+            <li><a href="lesiones.html">Tipos de lesiones</a></li>
+            <li><a href="emergencias.html">Números de emergencia</a></li>
+            <li><a href="hospitales.html">Hospitales cerca de mí</a></li>
+            <li><a href="tips.html">Tips preventivos</a></li>
+        </ul>
+    </nav>
+
+    <div class="contenido-numeros">
+        
+        <h1>🚨 Números de Emergencia Nacionales </h1>
+        
+        <p>Mantén la calma. Marca el número, indica tu ubicación precisa y describe brevemente la situación.</p>
+
+        <div class="bloque-numero">
+            <h2>Línea Única de Emergencias (Policía, Bomberos, Ambulancia)</h2>
+            <a href="tel:123" class="telefono">123</a>
+            <p style="margin-top: 5px;">Disponible 24/7 para coordinar todas las ayudas.</p>
+        </div>
+
+        <div class="bloque-numero">
+            <h2>Cruz Roja (Atención Prehospitalaria)</h2>
+            <a href="tel:132" class="telefono">132</a>
+            <p style="margin-top: 5px;">Especialistas en rescate y atención médica de urgencia.</p>
+        </div>
+
+        <div class="bloque-numero">
+            <h2>Bomberos</h2>
+            <a href="tel:119" class="telefono">119</a>
+            <p style="margin-top: 5px;">Para incendios, rescates y accidentes de tránsito.</p>
+        </div>
+        
+        <img src="Emergencia N.png" alt="Teléfono con botón de emergencia" class="imagen-emergencia">
+
+    </div>
+
+</body>
+</html>

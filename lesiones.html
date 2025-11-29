@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="icon" type="image/x-icon" href="Antonia.jpg"> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tipos de Lesiones | Primeros Auxilios</title>
+    <style>
+        
+ 
+        body {
+            background-color: #c3e3ff; 
+            font-family: Arial, sans-serif;
+            padding-top: 50px; 
+        }
+        
+  
+        .menu-superior {
+            list-style: none;
+            padding: 0; 
+            margin: 0; 
+            background-color: #333; 
+            overflow: hidden; 
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 100;
+        }
+        .menu-superior li {
+            float: left; 
+            border-right: 1px solid #bbb; 
+        }
+        .menu-superior li a {
+            display: block;
+            color: white; 
+            text-align: center;
+            padding: 14px 16px; 
+            text-decoration: none; 
+        }
+        .menu-superior li a:hover {
+            background-color: #111;
+        }
+
+
+        .contenedor-lista {
+            margin: 20px auto; 
+            padding: 25px;
+            width: 90%; 
+            max-width: 900px;
+            background-color: white; 
+            border: 2px solid #00796b; 
+            border-radius: 10px;
+            box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1);
+        }
+        
+   
+        .item-clicable {
+            cursor: pointer; 
+            font-weight: bold;
+            list-style: none; 
+            padding: 12px 0;
+            color: #00796b; 
+            border-bottom: 1px dashed #e0f2f1; 
+            font-size: 1.1em;
+        }
+        
+      
+        .pasos-a-seguir {
+            display: none; 
+            list-style: none; 
+            padding-bottom: 15px;
+            margin: 0;
+        }
+        
+       
+        .contenido-desplegable {
+            display: flex; 
+            align-items: flex-start;
+            padding-top: 15px;
+            gap: 20px; 
+        }
+        
+   
+        .imagen-lesion {
+            flex-shrink: 0;
+            width: 150px; 
+            height: auto;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+
+      
+        .lista-pasos {
+            list-style-type: disc; 
+            margin-left: 20px;
+            color: #333;
+            line-height: 1.6;
+            padding: 0;
+        }
+        .lista-pasos li {
+            margin-top: 5px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <nav>
+        <ul class="menu-superior">
+            <li><a href="index.html">Inicio</a></li> 
+            <li><a href="lesiones.html">Tipos de lesiones</a></li>
+            <li><a href="emergencias.html">Números de emergencia</a></li>
+            <li><a href="hospitales.html">Hospitales cerca de mí</a></li>
+            <li><a href="tips.html">Tips preventivos</a></li>
+        </ul>
+    </nav>
+
+    <div class="contenedor-lista">
+        <h1>🚨 Lesiones más comunes en casa</h1>
+        
+        <ul>
+            <li class="item-clicable" onclick="mostrarPasos('pasosCaidas')">• Caídas</li>
+            <ul id="pasosCaidas" class="pasos-a-seguir">
+                <div class="contenido-desplegable">
+                    <img src="caidas-escaleras.jpg" alt="Persona caída con dolor" class="imagen-lesion">
+                    <ul class="lista-pasos">
+                        <li>Si hay dolor fuerte, no muevas a la persona.</li>
+                        <li>Aplica compresas frías si solo es un golpe.</li>
+                        <li>Busca ayuda médica si pierde la conciencia o sangra mucho.</li>
+                    </ul>
+                </div>
+            </ul>
+
+            <li class="item-clicable" onclick="mostrarPasos('pasosAhogamiento')">• Ahogamiento o Sofocación</li>
+            <ul id="pasosAhogamiento" class="pasos-a-seguir">
+                <div class="contenido-desplegable">
+                    <img src="Ahogamiento Hp.png" alt="Maniobra de Heimlich" class="imagen-lesion">
+                    <ul class="lista-pasos">
+                        <li>Aplica la maniobra de Heimlich de inmediato.</li>
+                        <li>Llama rápido a los servicios de emergencia.</li>
+                        <li>Revisa si hay un objeto visible en la boca para retirarlo (solo si es visible).</li>
+                    </ul>
+                </div>
+            </ul>
+
+            <li class="item-clicable" onclick="mostrarPasos('pasosQuemaduras')">• Quemaduras</li>
+            <ul id="pasosQuemaduras" class="pasos-a-seguir">
+                <div class="contenido-desplegable">
+                    <img src="Quemadura HP.jpg" alt="Mano quemada con agua fría" class="imagen-lesion">
+                    <ul class="lista-pasos">
+                        <li>Enfriar la zona con agua fría (no helada) por 10 minutos.</li>
+                        <li>Cubrir con un vendaje limpio y seco.</li>
+                        <li>No aplicar mantequilla, aceites o remedios caseros.</li>
+                    </ul>
+                </div>
+            </ul>
+
+            <li class="item-clicable" onclick="mostrarPasos('pasosIntoxicacion')">• Intoxicación o envenenamiento</li>
+            <ul id="pasosIntoxicacion" class="pasos-a-seguir">
+                <div class="contenido-desplegable">
+                    <img src="Intoxicacion.png" alt="Botella de limpiador cerrada" class="imagen-lesion">
+                    <ul class="lista-pasos">
+                        <li>No inducir el vómito, a menos que un médico lo indique.</li>
+                        <li>Llamar a emergencias o a un centro de toxicología.</li>
+                        <li>Conservar la etiqueta del producto o alimento ingerido.</li>
+                    </ul>
+                </div>
+            </ul>
+
+            <li class="item-clicable" onclick="mostrarPasos('pasosVidrio')">• Lesiones por Vidrio</li>
+            <ul id="pasosVidrio" class="pasos-a-seguir">
+                <div class="contenido-desplegable">
+                    <img src="Herida vidrio.png" alt="Herida con sangre cubierta con paño" class="imagen-lesion">
+                    <ul class="lista-pasos">
+                        <li>Presiona la herida con un paño limpio para parar el sangrado.</li>
+                        <li>No quites los fragmentos de vidrio grandes.</li>
+                        <li>Lava y cubre los cortes pequeños con una gasa.</li>
+                    </ul>
+                </div>
+            </ul>
+
+        </ul>
+    </div>
+
+    <script>
+        function mostrarPasos(idLista) {
+            const lista = document.getElementById(idLista);
+            
+            if (lista.style.display === 'block') {
+                lista.style.display = 'none';
+            } else {
+                lista.style.display = 'block';
+            }
+        }
+    </script>
+
+</body>
+</html>
